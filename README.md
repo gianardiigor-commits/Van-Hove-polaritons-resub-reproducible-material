@@ -5,8 +5,7 @@ This repository contains the reproducibility material for the manuscript
 (https://arxiv.org/abs/2509.15849).
 
 The material is organized into two independent subfolders. Each subfolder has
-its own detailed `README.md`; this top-level file is only meant to help a reader
-of the manuscript decide where to go first.
+its own detailed `README.md`.
 
 ## Folder Guide
 
