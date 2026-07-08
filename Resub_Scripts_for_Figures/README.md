@@ -15,9 +15,9 @@ with `omega_0 = E_g` and single-particle bandwidth `W/E_g = 0.3`.
 | --- | --- | --- | --- |
 | Figure 2 | `Spectral_function_check.py` | Computes and plots the checkerboard spectral function density map `A(omega)` as a function of `g/E_g` and `omega/E_g`. | Running the script saves `Aqw_vs_gtoGap_final.pdf`. |
 | Figure 3 | `Pol_shift_2Dpar-check-1D.py` | Compares the lower-polariton shift for the checkerboard model, a 2D parabolic model, and a 1D parabolic model at fixed `(E_g, W)`. | `Pol_Shift_checkerboard_2Dparabolic_1Dparabolic_g_over_Eg.pdf`. |
-| Figure 10 | `Pol_shift_finite_temp.py` | Computes the lower-polariton energy shift for several temperatures `k_B T/E_g`. | Reference output in this folder: `4_05_pol_shift_finite_temp.pdf`.|
-| Figure 11 | `Self_finite_life.py` | Computes the real and imaginary parts of the photonic self-energy for nonzero fermionic broadening `eta_Sigma`. | Reference output in this folder: `4_05_Sigma_finite_life.pdf`. The current script displays the figures. 
-| Figure 12 | `Pol_shift_finite_life.py` | Computes the lower-polariton energy shift for increasing fermionic broadening `eta_Sigma/E_g`. | `5_06_pol_shift_finite_life.pdf`. |
+| Figure 10 | `Pol_shift_finite_temp.py` | Computes the lower-polariton energy shift for several temperatures `k_B T/E_g`. | Running the script saves: `FiniteT_shift_T0_T04.pdf'`.|
+| Figure 11 | `Self_finite_life.py` | Computes the real and imaginary parts of the photonic self-energy for nonzero fermionic broadening `eta_Sigma`. | The current script displays the figures. 
+| Figure 12 | `Pol_shift_finite_life.py` | Computes the lower-polariton energy shift for increasing fermionic broadening `eta_Sigma/E_g`. | Running the script saves: `5_06_pol_shift_finite_life.pdf`. |
 
 
 
