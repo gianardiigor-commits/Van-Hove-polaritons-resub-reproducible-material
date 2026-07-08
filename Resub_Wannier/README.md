@@ -207,19 +207,3 @@ The sign of individual hopping matrix elements can depend on the phase
 convention for the Wannier functions and on the chosen nearest-neighbor vector.
 For comparison with Eq. (21) and Eq. (22), it is often useful to inspect both
 the absolute values and the physical anisotropy `delta J = J_x - J_y`.
-
-## Included Numerical Example
-
-The included file
-`scan_v0_5_theta_1.333578_2band/results.csv` contains the representative
-`V_0 = 5`, `theta = 1.3335777587004611` calculation. It gives
-
-```text
-E_g ~= 3.184845 E_{r,L}
-t   ~= 0.169959 E_{r,L}
-J_x / eta_0 ~= 0.027012
-J_y / eta_0 ~= -0.008596
-```
-
-The imaginary parts of these hoppings are negligible numerical residuals after
-the phase rotation.
